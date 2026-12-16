@@ -1,16 +1,5 @@
-# Research and Background Study
+# **Research and Background**
 
-## 1. Introduction
-This section contains the research conducted before developing the Camera-Integrated Locking System.
+This section deals with security issues for students living in dormitories, in particular theft and unauthorized access to personal storage spaces. It will look at current security methods and their limitations and how technology can assist in improving locker safety.
 
-## 2. Problem Identification
-Traditional lockers may not provide sufficient documentation of unauthorised access.
-
-## 3. Existing Solutions
-Research into traditional locks, electronic locks and smart security systems.
-
-## 4. Research Findings
-(To be updated with information collected during the research process.)
-
-## 5. References
-(Add the websites, articles and other sources used in the research.)
+## **Research Questions:**
