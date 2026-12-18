@@ -1,4 +1,5 @@
 ##**Introduction**
+
 My name is Jangsem Tshangyang Lhamo. I am 13 years old and currently in the eighth grade at The Royal Academy, preparing to move into the 
 ninth grade. My interests include reading, exploring, creative arts, and developing new projects. Within creative arts, I especially enjoy 
 sculpting, painting, and crafts such as origami. I appreciate working in teams, learning from others, and communicating with them.
