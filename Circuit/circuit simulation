@@ -1,0 +1,7 @@
+In the simulation, the keypad operates as follows:
+
+# (Enter): Submits the entered PIN for verification.
+
+* (Clear/Reset): Deletes the currently entered PIN and resets the input.
+
+Incorrect PIN Alert: If an unauthorized user enters an incorrect PIN, the piezo buzzer sounds continuously until the correct PIN is entered.
