@@ -7,3 +7,6 @@
 6. Resistor (220 ohms): Limits the electric current flowing through the LED so it doesn't burn out.
 7. Slidesswitch: A manual toggle input. In this kind of lock project, it is commonly used as a door sensor placeholder (to simulate whether the door is open or closed), an arm/disarm switch, or a manual override/camera trigger in Tinkercad.
 8. Piezo: Provides audio feedback—beeping when you press a keypad button, playing a confirmation chime for a correct PIN, or sounding an alarm for wrong attempts.
+
+The code for the circuit was written by chatGPT beacuse I have not learned and I do not know how to use c++.
+Ashim Dawa helped me with checking if the circuit works or not and helped me improve what I did wrong and fix the mishaps. 
