@@ -1,6 +1,7 @@
 #**The Instuctions I followed:*
 
 Phase 1: 
+
 #*1*: Build the 3D Enclosure in Tinkercad 3D Design
  Open a New 3D ProjectLog into Tinkercad, click Create → 3D Design, and verify the bottom-right grid is set to Millimeters (mm).
 
