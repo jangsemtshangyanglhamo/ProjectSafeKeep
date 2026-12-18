@@ -32,12 +32,12 @@ Phase 1: Build the Circuit in Tinkercad.
   its Anode (bent leg) through the 220 Ω resistor to Arduino pin 12. Finally, connect the Piezo buzzer Positive terminal to Arduino pin 13 
   and its Negative terminal to the - rail.
 
-7. Add the Code and Test the Simulation:
+7.Add the Code and Test the Simulation:
    7.Add the Code and Test the Simulation:3 min.Click Code in the top toolbar, switch the edit mode dropdown from Blocks to Text, and paste
    the Arduino sketch provided earlier. Click Serial Monitor at the bottom of the code panel to view system messages, then press
    Start Simulation.
 
-8. The code used ( Ashim Dawa helped me with the developemt and cross checking the code to see if the components work or not)
+8.The code used ( Ashim Dawa helped me with the developemt and cross checking the code to see if the components work or not)
    #include <Keypad.h>
 #include <Servo.h>
 
