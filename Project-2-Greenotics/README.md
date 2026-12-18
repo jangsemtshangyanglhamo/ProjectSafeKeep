@@ -1,4 +1,5 @@
 ##**Greenotics**
+
 #**Overview:**
 Greenotics is a compact, low-cost waste segregation system designed to sort mixed waste at the point where it is generated. Instead of relying on people to separate dirty and unsanitary items by hand, Greenotics uses sensors, AI, and a simple mechanical diverter to identify materials and route each item into the correct bin.
 The project focuses on decentralised waste management: homes, schools, offices, clinics, community centres, monasteries, and small towns. It is not intended to replace large industrial recycling plants. It is a practical source-segregation tool that helps cleaner recycling and composting begin at the household or community level.
