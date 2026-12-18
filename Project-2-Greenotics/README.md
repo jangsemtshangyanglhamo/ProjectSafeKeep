@@ -91,11 +91,11 @@ Greenotics works best with standard-sized items. The system may need supervision
 It is also not built for heavy industrial waste or extreme weather without protection. These are design boundaries, not reasons to abandon the idea. They define where the system delivers the most value and where future improvements should focus.
 
 #**When Did the Project Idea Start?*
-The idea for Greenotics began in Grade 7, when I was trying to get selected as part of the STEAM project. At that stage, the goal was not to build a large industrial machine or solve the entire waste problem at once. I wanted to start small.
+The idea for Greenotics began in Grade 7, when I was trying to get selected as part of the STEAM project. At that stage, the goal was not to build a large industrial machine or solve the entire waste problem at once. I wanted to start small. The idea came from a youtube video. 
 
 The project was intentionally conceived as a small-scale project: a simple system that could sit close to where waste is produced and make separation easier for one home, one classroom, or one community space. That early scope shaped the central idea behind Greenotics: instead of asking people to sort waste manually, build a compact and affordable system that makes correct segregation automatic, clean, and practical.
 
-What started as a Grade 7 project idea has grown into a broader vision for community-level waste management, student-led innovation, and cleaner recycling and composting systems across Bhutan. But the starting point remains the same: begin small, prove the idea, and then scale it through replication.
+What started as a Grade 7 project idea has grown into a broader vision for community-level waste management, student-led innovation, and cleaner recycling and composting systems across Bhutan. But the starting point remains the same: begin small, prove the idea, and then scale it through replication. 
 
 #**Project Scope:*
 Greenotics is deliberately designed as a small-scale project.
