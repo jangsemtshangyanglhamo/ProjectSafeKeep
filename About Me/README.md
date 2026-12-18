@@ -5,10 +5,12 @@ ninth grade. My interests include reading, exploring, creative arts, and develop
 sculpting, painting, and crafts such as origami. I appreciate working in teams, learning from others, and communicating with them.
 
 ##**Drive**
+
 I have always wanted to turn my dreams into something concrete. I want to learn, grow, and make my inner child proud. I believe my strengths 
 will be useful in the Fab Academy course, and that it is a great opportunity to explore, learn, and make my dreams a reality.
 
 ##**Few of the qualities I can offer.**
+
 - Communication: I communicate clearly and listen carefully, which helps prevent misunderstandings and keeps teams aligned.
 - Organization: I stay organized and keep my workspace, materials, and tasks neat and properly arranged.
 - Robotics: I am familiar with many of the components used in simple robotics projects and am eager to expand my technical knowledge.
